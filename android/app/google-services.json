@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "652332502342",
+    "project_id": "emergency-disaster-system",
+    "storage_bucket": "emergency-disaster-system.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:652332502342:android:d807a28808d31676b96947",
+        "android_client_info": {
+          "package_name": "com.emergency.disaster"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkLk1z7yQAVF6BVT4QnEjoFmpkoyYnMOo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:652332502342:android:4a042aabe4a81fd8b96947",
+        "android_client_info": {
+          "package_name": "com.example.emergency_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkLk1z7yQAVF6BVT4QnEjoFmpkoyYnMOo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
